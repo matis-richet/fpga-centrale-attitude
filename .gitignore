@@ -1,0 +1,6 @@
+# Fichiers générés par GHDL et GTKWave
+*.cf
+*.o
+*.ghw
+*.vcd
+*.exe
